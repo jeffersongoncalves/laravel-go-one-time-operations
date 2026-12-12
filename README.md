@@ -1,5 +1,9 @@
 # Laravel Go One-Time Operations
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-one-time-operations?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-one-time-operations/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-one-time-operations/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-one-time-operations/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-one-time-operations?style=flat-square)](LICENSE.md)
+
 Run code once per environment, after a deploy, in a [Laravel for Go](https://go.laravel.com) app: data fixes, backfills, seeding new settings. Each operation runs once, in name order, inline or on the queue, and an `operations` table records what already ran.
 
 Go take on [timokoerber/laravel-one-time-operations](https://github.com/TimoKoerber/laravel-one-time-operations). Go has no operation files to discover, so the app lists its operations in code.
